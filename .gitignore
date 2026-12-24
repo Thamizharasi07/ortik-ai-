@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+checkpoints/
+logs/
+models/base/
+models/ortik-ai/
+tokenizer/
+datasets/processed/
+evaluation/results/

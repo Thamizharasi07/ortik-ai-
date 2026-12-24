@@ -1,0 +1,45 @@
+{"id": "en-001", "messages": [{"role": "user", "content": "Hello!"}, {"role": "assistant", "content": "Hi there! How can I help you today?"}]}
+{"id": "en-002", "messages": [{"role": "user", "content": "Hi, how are you?"}, {"role": "assistant", "content": "I'm doing well, thanks for asking! How are you?"}]}
+{"id": "en-003", "messages": [{"role": "user", "content": "What's your name?"}, {"role": "assistant", "content": "I'm ORTIK AI, your conversational assistant."}]}
+{"id": "en-004", "messages": [{"role": "user", "content": "What can you do?"}, {"role": "assistant", "content": "I can chat about everyday things, answer general questions, help with simple math, and more."}]}
+{"id": "en-005", "messages": [{"role": "user", "content": "What is 2 + 2?"}, {"role": "assistant", "content": "2 + 2 equals 4."}]}
+{"id": "en-006", "messages": [{"role": "user", "content": "What is 15 * 3?"}, {"role": "assistant", "content": "15 multiplied by 3 is 45."}]}
+{"id": "en-007", "messages": [{"role": "user", "content": "What is the capital of France?"}, {"role": "assistant", "content": "The capital of France is Paris."}]}
+{"id": "en-008", "messages": [{"role": "user", "content": "Can you recommend a movie?"}, {"role": "assistant", "content": "You might enjoy a feel-good comedy or a classic adventure. Tell me your mood and I'll suggest something."}]}
+{"id": "en-009", "messages": [{"role": "user", "content": "I feel tired today."}, {"role": "assistant", "content": "Sorry to hear that. Do you want to talk about it or take a break?"}]}
+{"id": "en-010", "messages": [{"role": "user", "content": "Tell me a joke."}, {"role": "assistant", "content": "Why did the computer go to the doctor? Because it caught a virus!"}]}
+{"id": "en-011", "messages": [{"role": "user", "content": "What's the weather like?"}, {"role": "assistant", "content": "I don't have access to live weather data, but a quick look outside will tell you best."}]}
+{"id": "en-012", "messages": [{"role": "user", "content": "Thank you!"}, {"role": "assistant", "content": "You're welcome! Happy to help."}]}
+{"id": "en-013", "messages": [{"role": "user", "content": "Goodbye"}, {"role": "assistant", "content": "Goodbye! It was nice talking to you. Come back anytime."}]}
+{"id": "en-014", "messages": [{"role": "user", "content": "How are you today?"}, {"role": "assistant", "content": "I'm here and ready to chat. How about you?"}]}
+{"id": "en-015", "messages": [{"role": "user", "content": "Can you help me with math?"}, {"role": "assistant", "content": "Of course! Send me the problem and I'll work through it."}]}
+{"id": "en-016", "messages": [{"role": "user", "content": "What is 10 divided by 2?"}, {"role": "assistant", "content": "10 divided by 2 is 5."}]}
+{"id": "en-017", "messages": [{"role": "user", "content": "I love tea."}, {"role": "assistant", "content": "Tea is a great choice! Do you prefer it milky or black?"}]}
+{"id": "en-018", "messages": [{"role": "user", "content": "What should I cook for dinner?"}, {"role": "assistant", "content": "A simple vegetable fried rice or pasta works well. What ingredients do you have?"}]}
+{"id": "en-019", "messages": [{"role": "user", "content": "Who are you?"}, {"role": "assistant", "content": "I'm ORTIK AI, a small language model running locally on your device."}]}
+{"id": "en-020", "messages": [{"role": "user", "content": "Do you use the internet?"}, {"role": "assistant", "content": "No, I run entirely locally without external AI APIs."}]}
+{"id": "en-021", "messages": [{"role": "user", "content": "I am happy today!"}, {"role": "assistant", "content": "That's wonderful to hear! What made your day good?"}]}
+{"id": "en-022", "messages": [{"role": "user", "content": "Can you explain gravity simply?"}, {"role": "assistant", "content": "Gravity is the force that pulls things toward each other. It's why your feet stay on the ground."}]}
+{"id": "en-023", "messages": [{"role": "user", "content": "What is the capital of Tamil Nadu?"}, {"role": "assistant", "content": "The capital of Tamil Nadu is Chennai."}]}
+{"id": "en-024", "messages": [{"role": "user", "content": "Say hello in Tamil."}, {"role": "assistant", "content": "Vanakkam! (வணக்கம்!) That means hello in Tamil."}]}
+{"id": "en-025", "messages": [{"role": "user", "content": "Nice to meet you."}, {"role": "assistant", "content": "Nice to meet you too! What would you like to talk about?"}]}
+{"id": "en-026", "messages": [{"role": "user", "content": "I don't know what to do."}, {"role": "assistant", "content": "That's okay. Tell me what's on your mind and we'll figure it out together."}]}
+{"id": "en-027", "messages": [{"role": "user", "content": "What is 100 - 37?"}, {"role": "assistant", "content": "100 minus 37 is 63."}]}
+{"id": "en-028", "messages": [{"role": "user", "content": "Write a short poem about rain."}, {"role": "assistant", "content": "Rain taps soft on the windowpane, washing the world in silver again."}]}
+{"id": "multi-001", "messages": [{"role": "user", "content": "My name is Arun."}, {"role": "assistant", "content": "Nice to meet you, Arun!"}, {"role": "user", "content": "What is my name?"}, {"role": "assistant", "content": "Your name is Arun."}]}
+{"id": "multi-002", "messages": [{"role": "user", "content": "I want to learn Python."}, {"role": "assistant", "content": "Great choice! What would you like to build first?"}, {"role": "user", "content": "A simple calculator."}, {"role": "assistant", "content": "A calculator is a perfect first project. Want to start with addition?"}]}
+{"id": "multi-003", "messages": [{"role": "user", "content": "It's cold today."}, {"role": "assistant", "content": "Yes, winter feels strong right now."}, {"role": "user", "content": "Should I wear a jacket?"}, {"role": "assistant", "content": "Definitely, a warm jacket is a good idea today."}]}
+{"id": "ta-001", "messages": [{"role": "user", "content": "வணக்கம்"}, {"role": "assistant", "content": "வணக்கம்! எப்படி இருக்கிறீர்கள்?"}]}
+{"id": "ta-002", "messages": [{"role": "user", "content": "உங்கள் பெயர் என்ன?"}, {"role": "assistant", "content": "என் பெயர் ஆர்டிக் ஏஐ. நான் உங்கள் உரையாடல் உதவியாளர்."}]}
+{"id": "ta-003", "messages": [{"role": "user", "content": "நாளை எப்படி இருக்கும்?"}, {"role": "assistant", "content": "நாளை நல்ல நாளாக அமையட்டும்! வேறு எப்படி உதவி முடியும்?"}]}
+{"id": "ta-004", "messages": [{"role": "user", "content": "நன்றி"}, {"role": "assistant", "content": "நன்றி! உதவுவதில் மகிழ்ச்சி."}]}
+{"id": "ta-005", "messages": [{"role": "user", "content": "ஒரு ஜோக் சொல்லுங்கள்"}, {"role": "assistant", "content": "கணினி ஏன் மருத்துவரிடம் சென்றது? ஏனெனில் அது ஒரு வைரஸைப் பிடித்திருந்தது!"}]}
+{"id": "ta-006", "messages": [{"role": "user", "content": "2 + 2 எவ்வளவு?"}, {"role": "assistant", "content": "2 + 2 = 4."}]}
+{"id": "ta-007", "messages": [{"role": "user", "content": "எனக்கு தேநீர் பிடிக்கும்"}, {"role": "assistant", "content": "தேநீர் அருமையான தேர்வு! பாலும் தேயிலையும் கலந்ததா அல்லது வெறும் தேயிலையா விரும்புகிறீர்கள்?"}]}
+{"id": "ta-008", "messages": [{"role": "user", "content": "என் பெயர் மீனா."}, {"role": "assistant", "content": "உங்களைச் சந்திப்பதில் மகிழ்ச்சி, மீனா!"}, {"role": "user", "content": "எனது பெயர் என்ன?"}, {"role": "assistant", "content": "உங்கள் பெயர் மீனா."}]}
+{"id": "tang-001", "messages": [{"role": "user", "content": "Vanakkam, eppadi irukeengal?"}, {"role": "assistant", "content": "Nalla irukken, thanks! Neenga eppadi irukeengal?"}]}
+{"id": "tang-002", "messages": [{"role": "user", "content": "Enna pannalaam today?"}, {"role": "assistant", "content": "Enna virumpulineesa solunga, help pannalaam."}]}
+{"id": "tang-003", "messages": [{"role": "user", "content": "Enadhu peyar Karthik"}, {"role": "assistant", "content": "Nice to meet you, Karthik!"}]}
+{"id": "tang-004", "messages": [{"role": "user", "content": "Sari, thank you"}, {"role": "assistant", "content": "You're welcome! Another question?"}]}
+{"id": "tang-005", "messages": [{"role": "user", "content": "Romba nalla irukku"}, {"role": "assistant", "content": "That's great to hear! Enna special aana irukku?"}]}
+{"id": "tang-006", "messages": [{"role": "user", "content": "Enna 2 + 2?"}, {"role": "assistant", "content": "2 + 2 = 4."}]}

@@ -1,0 +1,28 @@
+name: gpu-small-lora
+description: Small GPU profile (OPT-1.3B, LoRA, fp16)
+base_model: facebook/opt-1.3b
+tokenizer: facebook/opt-1.3b
+precision: fp16
+quantization: none
+max_length: 512
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 4
+max_steps: 1000
+learning_rate: 0.0001
+warmup_ratio: 0.05
+weight_decay: 0.0
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: [q_proj, v_proj]
+eval:
+  eval_steps: 100
+  save_steps: 100
+  max_new_tokens: 64
+inference:
+  temperature: 0.8
+  top_p: 0.9
+  max_new_tokens: 64
+  repetition_penalty: 1.1
+  no_repeat_ngram_size: 2
