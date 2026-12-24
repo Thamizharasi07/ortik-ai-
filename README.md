@@ -113,6 +113,16 @@ python3 inference/chat.py --log                          # opt-in conversation l
 
 Terminal commands: `/reset` clears context, `/quit` exits. The engine manages multi-turn history, truncates the context window from the oldest turns, and uses temperature, top-p, repetition penalty and no-repeat-n-gram sampling. It falls back to CPU automatically when no GPU is present. The system prompt always discloses the underlying base model — ORTIK AI never hides its model origin.
 
+### Optional local web UI
+
+```bash
+pip3 install -r requirements-ui.txt
+python3 inference/ui.py                          # http://127.0.0.1:7860
+python3 inference/ui.py --version v0.1-smoke --port 7861
+```
+
+The web UI streams responses in the browser and supports clearing the conversation. It binds to `127.0.0.1` and public sharing is disabled — it is only reachable on your own machine.
+
 ### Optional GGUF export
 
 ```bash
